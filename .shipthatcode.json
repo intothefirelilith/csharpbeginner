@@ -1,0 +1,58 @@
+{
+  "course": "csharp-fundamentals",
+  "language": "csharp",
+  "language_id": 51,
+  "entrypoint": "main.cs",
+  "version": 1,
+  "content_hash": "79e752a085f88d98",
+  "lessons": [
+    {
+      "slug": "hello-csharp",
+      "tests_hash": "4b8efaab3f8a"
+    },
+    {
+      "slug": "variables",
+      "tests_hash": "825d6c6cb914"
+    },
+    {
+      "slug": "string-interpolation",
+      "tests_hash": "2bb923a096f1"
+    },
+    {
+      "slug": "conditionals",
+      "tests_hash": "4b1570947854"
+    },
+    {
+      "slug": "loops",
+      "tests_hash": "413e67ef4e7e"
+    },
+    {
+      "slug": "methods",
+      "tests_hash": "2da54e060881"
+    },
+    {
+      "slug": "classes",
+      "tests_hash": "389d9de0c9e3"
+    },
+    {
+      "slug": "collections",
+      "tests_hash": "c666cb73cfef"
+    },
+    {
+      "slug": "linq",
+      "tests_hash": "a4b2fb120035"
+    },
+    {
+      "slug": "inheritance",
+      "tests_hash": "f45c745c27ac"
+    },
+    {
+      "slug": "interfaces",
+      "tests_hash": "f493314fa2b5"
+    },
+    {
+      "slug": "exceptions",
+      "tests_hash": "6825281274ed"
+    }
+  ]
+}
